@@ -3,381 +3,613 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ערן שומרון יועצים — ייעוץ עסקי למפעלים ותעשיות</title>
-<meta name="description" content="ייעוץ עסקי מעשי לבעלי מפעלים ותעשיות. מגדילים רווחים, מייעלים תהליכים, בלי סיבוכים. 20+ שנות ניסיון, 1000+ עסקים.">
-<meta property="og:title" content="ערן שומרון יועצים — ייעוץ עסקי שמניע תוצאות">
-<meta property="og:description" content="מגדילים רווחים. מייעלים תהליכים. בלי סיבוכים. ייעוץ ישיר ומעשי לבעלי מפעלים ותעשיות.">
-<meta property="og:type" content="website">
+<title>אסטרטגיית שיווק — ערן שומרון יועצים | Renumber Agency</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-// TODO: Add pixel ID
-// fbq('init', 'PIXEL_ID');
-// fbq('track', 'PageView');
-</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --primary:#1B3A5C;
-  --accent:#E8A838;
-  --accent-hover:#D4952E;
-  --dark:#0F2137;
+  --primary:#4D41DE;
+  --accent:#FFC609;
+  --coral:#FF4F59;
+  --dark:#1a1a2e;
   --text:#2D3748;
   --text-light:#718096;
   --bg:#FAFBFC;
-  --white:#FFFFFF;
-  --success:#38A169;
+  --white:#FFF;
+  --mint:#EEF3F0;
   --border:#E2E8F0;
-  --shadow:0 4px 20px rgba(27,58,92,0.08);
-  --shadow-lg:0 12px 40px rgba(27,58,92,0.12);
+  --shadow:0 2px 12px rgba(0,0,0,0.06);
+  --shadow-lg:0 8px 30px rgba(0,0,0,0.08);
 }
-body{font-family:'Heebo',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
-.container{max-width:1100px;margin:0 auto;padding:0 24px}
+body{font-family:'Heebo',sans-serif;color:var(--text);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+.container{max-width:900px;margin:0 auto;padding:0 24px}
 
-/* HERO */
-.hero{background:linear-gradient(135deg,var(--dark) 0%,var(--primary) 60%,#2D5A8E 100%);padding:60px 0 70px;position:relative;overflow:hidden}
-.hero::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
-.hero-content{position:relative;z-index:1;text-align:center}
-.hero-badge{display:inline-block;background:rgba(232,168,56,0.15);color:var(--accent);padding:6px 20px;border-radius:50px;font-size:14px;font-weight:600;margin-bottom:20px;border:1px solid rgba(232,168,56,0.3)}
-.hero h1{color:var(--white);font-size:clamp(28px,5vw,46px);font-weight:800;line-height:1.3;margin-bottom:16px}
-.hero h1 span{color:var(--accent);display:block}
-.hero-sub{color:rgba(255,255,255,0.8);font-size:clamp(16px,2.5vw,20px);font-weight:300;max-width:650px;margin:0 auto 32px;line-height:1.6}
-.hero-stats{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-top:40px}
-.stat{text-align:center}
-.stat-num{color:var(--accent);font-size:32px;font-weight:800;display:block}
-.stat-label{color:rgba(255,255,255,0.7);font-size:13px;font-weight:400}
+/* COVER */
+.cover{background:linear-gradient(135deg,var(--dark) 0%,#2a2a5e 50%,var(--primary) 100%);padding:60px 0 50px;text-align:center;position:relative;overflow:hidden}
+.cover::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:40px;background:var(--bg);border-radius:50% 50% 0 0}
+.cover-logo{font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:32px;letter-spacing:1px}
+.cover-logo span{color:var(--accent);font-weight:700}
+.cover-tag{display:inline-block;background:rgba(255,198,9,0.15);color:var(--accent);padding:6px 20px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:20px;border:1px solid rgba(255,198,9,0.25)}
+.cover h1{color:var(--white);font-size:clamp(26px,4.5vw,40px);font-weight:800;line-height:1.3;margin-bottom:12px}
+.cover h1 em{color:var(--accent);font-style:normal}
+.cover-sub{color:rgba(255,255,255,0.65);font-size:16px;font-weight:300;max-width:550px;margin:0 auto 8px}
+.cover-meta{color:rgba(255,255,255,0.4);font-size:13px;margin-top:24px}
 
-/* CTA BUTTON */
-.cta-btn{display:inline-block;background:var(--accent);color:var(--dark);padding:16px 48px;border-radius:8px;font-size:18px;font-weight:700;text-decoration:none;border:none;cursor:pointer;transition:all .3s;box-shadow:0 4px 15px rgba(232,168,56,0.4)}
-.cta-btn:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 6px 25px rgba(232,168,56,0.5)}
-.cta-btn-outline{background:transparent;border:2px solid rgba(255,255,255,0.4);color:var(--white);box-shadow:none;padding:14px 36px;font-size:16px}
-.cta-btn-outline:hover{background:rgba(255,255,255,0.1);border-color:var(--white)}
+/* SECTION */
+section{padding:56px 0}
+section:nth-child(even){background:var(--white)}
+.section-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:var(--primary);color:var(--white);border-radius:50%;font-size:16px;font-weight:700;margin-bottom:12px}
+.section-title{font-size:clamp(22px,3vw,28px);font-weight:800;color:var(--dark);margin-bottom:8px;line-height:1.3}
+.section-sub{color:var(--text-light);font-size:15px;margin-bottom:32px;max-width:700px}
+.highlight-box{background:linear-gradient(135deg,#f0eeff,#eef3ff);border-right:4px solid var(--primary);padding:20px 24px;border-radius:0 10px 10px 0;margin:24px 0;font-size:15px}
+.highlight-box strong{color:var(--primary)}
+.accent-box{background:linear-gradient(135deg,#fff8e1,#fff3cd);border-right:4px solid var(--accent);padding:20px 24px;border-radius:0 10px 10px 0;margin:24px 0;font-size:15px}
+.accent-box strong{color:#b8860b}
+.coral-box{background:linear-gradient(135deg,#fff0f0,#ffe8e8);border-right:4px solid var(--coral);padding:20px 24px;border-radius:0 10px 10px 0;margin:24px 0;font-size:15px}
+.coral-box strong{color:var(--coral)}
 
-/* PAIN SECTION */
-.pain{padding:70px 0;background:var(--white)}
-.section-tag{color:var(--accent);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;text-align:center}
-.section-title{font-size:clamp(24px,3.5vw,34px);font-weight:800;color:var(--dark);text-align:center;margin-bottom:16px;line-height:1.3}
-.section-sub{color:var(--text-light);font-size:17px;text-align:center;max-width:600px;margin:0 auto 48px}
-.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.pain-card{background:var(--bg);border-radius:12px;padding:28px;border:1px solid var(--border);transition:all .3s}
-.pain-card:hover{border-color:var(--accent);box-shadow:var(--shadow)}
-.pain-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--primary),#2D5A8E);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:22px}
-.pain-card h3{font-size:18px;font-weight:700;color:var(--dark);margin-bottom:8px}
-.pain-card p{color:var(--text-light);font-size:15px;line-height:1.7}
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:24px 0}
+.card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:24px;transition:all .2s}
+.card:hover{box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.card-icon{font-size:28px;margin-bottom:10px;display:block}
+.card h3{font-size:17px;font-weight:700;color:var(--dark);margin-bottom:6px}
+.card p{color:var(--text-light);font-size:14px;line-height:1.7}
+.card-tag{display:inline-block;background:var(--mint);color:var(--primary);padding:2px 10px;border-radius:20px;font-size:11px;font-weight:600;margin-bottom:8px}
 
-/* PROCESS */
-.process{padding:70px 0;background:var(--bg)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;counter-reset:step}
-.step{background:var(--white);border-radius:12px;padding:32px 24px;text-align:center;border:1px solid var(--border);position:relative;transition:all .3s}
-.step:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
-.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:44px;height:44px;background:var(--accent);color:var(--dark);font-size:20px;font-weight:800;border-radius:50%;margin:0 auto 16px}
-.step h3{font-size:17px;font-weight:700;color:var(--dark);margin-bottom:8px}
-.step p{color:var(--text-light);font-size:14px;line-height:1.6}
+/* LISTS */
+.check-list{list-style:none;padding:0;margin:16px 0}
+.check-list li{padding:8px 0;padding-right:28px;position:relative;font-size:15px;border-bottom:1px solid var(--border)}
+.check-list li:last-child{border:none}
+.check-list li::before{content:'✓';position:absolute;right:0;color:var(--primary);font-weight:700;font-size:16px}
+.num-list{list-style:none;padding:0;margin:16px 0;counter-reset:item}
+.num-list li{padding:12px 0;padding-right:36px;position:relative;font-size:15px;border-bottom:1px solid var(--border);counter-increment:item}
+.num-list li:last-child{border:none}
+.num-list li::before{content:counter(item);position:absolute;right:0;width:24px;height:24px;background:var(--primary);color:var(--white);border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;top:14px}
 
-/* SOCIAL PROOF */
-.proof{padding:70px 0;background:var(--white)}
-.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.testimonial{background:var(--bg);border-radius:12px;padding:28px;border:1px solid var(--border);position:relative}
-.testimonial::before{content:'"';position:absolute;top:16px;right:20px;font-size:60px;color:var(--accent);opacity:0.3;font-family:Georgia,serif;line-height:1}
-.testimonial p{font-size:15px;line-height:1.8;color:var(--text);margin-bottom:16px;font-style:italic;position:relative;z-index:1}
-.testimonial-author{display:flex;align-items:center;gap:12px}
-.testimonial-avatar{width:40px;height:40px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:16px}
-.testimonial-name{font-weight:700;color:var(--dark);font-size:14px}
-.testimonial-role{color:var(--text-light);font-size:12px}
-.stars{color:var(--accent);font-size:14px;margin-bottom:12px;letter-spacing:2px}
+/* TABLE */
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px;border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+.data-table th{background:var(--primary);color:var(--white);padding:12px 16px;font-weight:600;text-align:right}
+.data-table td{padding:12px 16px;border-bottom:1px solid var(--border);background:var(--white)}
+.data-table tr:last-child td{border:none}
+.data-table tr:hover td{background:var(--mint)}
 
-/* WHO IS IT FOR */
-.audience{padding:70px 0;background:var(--bg)}
-.audience-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.audience-item{background:var(--white);border-radius:12px;padding:24px;text-align:center;border:1px solid var(--border);transition:all .3s}
-.audience-item:hover{border-color:var(--accent);box-shadow:var(--shadow)}
-.audience-item .emoji{font-size:36px;margin-bottom:12px;display:block}
-.audience-item h3{font-size:16px;font-weight:700;color:var(--dark);margin-bottom:6px}
-.audience-item p{color:var(--text-light);font-size:13px}
+/* FUNNEL */
+.funnel{display:flex;flex-direction:column;gap:2px;margin:24px 0;max-width:600px}
+.funnel-step{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:8px;color:var(--white);font-weight:600;font-size:15px}
+.funnel-step:nth-child(1){background:var(--primary)}
+.funnel-step:nth-child(2){background:#5b50e6;margin:0 16px}
+.funnel-step:nth-child(3){background:#6a5fe8;margin:0 32px}
+.funnel-step:nth-child(4){background:#7a6feb;margin:0 48px}
+.funnel-step:nth-child(5){background:var(--accent);color:var(--dark);margin:0 64px}
+.funnel-icon{font-size:22px;min-width:30px;text-align:center}
+.funnel-text span{display:block;font-weight:400;font-size:12px;opacity:0.8}
 
-/* FORM SECTION */
-.form-section{padding:70px 0;background:linear-gradient(135deg,var(--dark) 0%,var(--primary) 100%);position:relative}
-.form-wrapper{max-width:560px;margin:0 auto;background:var(--white);border-radius:16px;padding:40px 32px;box-shadow:var(--shadow-lg)}
-.form-wrapper h2{font-size:26px;font-weight:800;color:var(--dark);text-align:center;margin-bottom:8px}
-.form-wrapper .form-sub{color:var(--text-light);text-align:center;font-size:15px;margin-bottom:28px}
-.form-group{margin-bottom:16px}
-.form-group label{display:block;font-size:14px;font-weight:600;color:var(--dark);margin-bottom:6px}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;border:1.5px solid var(--border);border-radius:8px;font-size:15px;font-family:'Heebo',sans-serif;background:var(--bg);transition:border-color .2s;direction:rtl}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(232,168,56,0.15)}
-.form-group textarea{height:80px;resize:vertical}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.submit-btn{width:100%;padding:16px;background:var(--accent);color:var(--dark);font-size:18px;font-weight:700;border:none;border-radius:8px;cursor:pointer;transition:all .3s;font-family:'Heebo',sans-serif;margin-top:8px}
-.submit-btn:hover{background:var(--accent-hover);transform:translateY(-1px);box-shadow:0 4px 15px rgba(232,168,56,0.4)}
-.form-trust{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px;color:var(--text-light);font-size:12px}
-.form-trust span{display:flex;align-items:center;gap:4px}
-.form-success{display:none;text-align:center;padding:40px 20px}
-.form-success h3{font-size:24px;color:var(--success);font-weight:700;margin-bottom:8px}
-.form-success p{color:var(--text-light);font-size:16px}
+/* BUDGET */
+.budget-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:24px 0}
+.budget-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:20px;text-align:center}
+.budget-card .num{font-size:28px;font-weight:800;color:var(--primary);display:block}
+.budget-card .label{font-size:13px;color:var(--text-light);margin-top:4px}
 
-/* URGENCY */
-.urgency-bar{background:var(--accent);padding:14px;text-align:center;color:var(--dark);font-weight:600;font-size:15px}
+/* TIMELINE */
+.timeline{position:relative;padding-right:32px;margin:24px 0}
+.timeline::before{content:'';position:absolute;right:12px;top:0;bottom:0;width:2px;background:var(--border)}
+.timeline-item{position:relative;margin-bottom:28px}
+.timeline-item::before{content:'';position:absolute;right:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--primary);border:3px solid var(--white);box-shadow:0 0 0 2px var(--primary)}
+.timeline-item.active::before{background:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.timeline-week{font-size:12px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.timeline-item h4{font-size:16px;font-weight:700;color:var(--dark);margin-bottom:4px}
+.timeline-item p{font-size:14px;color:var(--text-light)}
+
+/* AD EXAMPLES */
+.ad-examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:24px 0}
+.ad-example{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.ad-header{background:var(--mint);padding:12px 16px;font-size:12px;font-weight:600;color:var(--primary);display:flex;align-items:center;gap:8px}
+.ad-body{padding:20px}
+.ad-body h4{font-size:16px;font-weight:700;color:var(--dark);margin-bottom:8px}
+.ad-body p{font-size:14px;color:var(--text);line-height:1.7;margin-bottom:12px}
+.ad-cta-tag{display:inline-block;background:var(--primary);color:var(--white);padding:6px 16px;border-radius:6px;font-size:13px;font-weight:600}
+.ad-meta{padding:12px 16px;background:#f7f7f7;font-size:11px;color:var(--text-light);display:flex;justify-content:space-between}
+
+/* GEO */
+.geo-tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.geo-tag{background:var(--mint);color:var(--primary);padding:6px 14px;border-radius:20px;font-size:13px;font-weight:500;border:1px solid rgba(77,65,222,0.15)}
 
 /* FOOTER */
-.footer{background:var(--dark);color:rgba(255,255,255,0.5);padding:24px 0;text-align:center;font-size:13px}
-.footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+.footer{background:var(--dark);color:rgba(255,255,255,0.5);padding:32px 0;text-align:center;font-size:13px}
+.footer-brand{color:var(--accent);font-weight:700;font-size:15px;margin-bottom:4px;display:block}
 
-/* FLOAT CTA */
-.float-cta{position:fixed;bottom:0;left:0;right:0;background:var(--white);padding:12px 20px;box-shadow:0 -4px 20px rgba(0,0,0,0.1);z-index:100;display:none;text-align:center}
-.float-cta .cta-btn{width:100%;max-width:400px;padding:14px;font-size:16px}
+/* TOC */
+.toc{background:var(--white);border-radius:12px;padding:28px;margin:32px 0;border:1px solid var(--border);box-shadow:var(--shadow)}
+.toc h3{font-size:18px;font-weight:700;color:var(--dark);margin-bottom:16px}
+.toc-list{list-style:none;padding:0;counter-reset:toc}
+.toc-list li{counter-increment:toc;padding:8px 0;border-bottom:1px solid var(--border);font-size:15px}
+.toc-list li:last-child{border:none}
+.toc-list li::before{content:counter(toc) ".";color:var(--primary);font-weight:700;margin-left:8px}
+.toc-list a{color:var(--text);text-decoration:none;transition:color .2s}
+.toc-list a:hover{color:var(--primary)}
 
 /* RESPONSIVE */
 @media(max-width:768px){
-  .hero{padding:40px 0 50px}
-  .hero-stats{gap:24px}
-  .stat-num{font-size:26px}
-  .form-row{grid-template-columns:1fr}
-  .form-wrapper{padding:28px 20px}
-  .pain,.process,.proof,.audience,.form-section{padding:50px 0}
-  .float-cta{display:block}
+  .cover{padding:40px 0 40px}
+  section{padding:40px 0}
+  .funnel-step{margin:0!important;font-size:13px;padding:12px 14px}
+  .data-table{font-size:12px}
+  .data-table th,.data-table td{padding:8px 10px}
+  .ad-examples{grid-template-columns:1fr}
+}
+
+@media print{
+  .cover{padding:30px 0;background:var(--dark)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:30px 0;page-break-inside:avoid}
 }
 </style>
 </head>
 <body>
 
-<!-- URGENCY BAR -->
-<div class="urgency-bar">
-  ⚡ מקומות מוגבלים — מקבלים רק 5 עסקים חדשים בחודש
-</div>
+<!-- COVER -->
+<header class="cover">
+  <div class="container">
+    <div class="cover-logo">הוכן על ידי <span>Renumber Agency</span></div>
+    <div class="cover-tag">📋 מסמך אסטרטגיה שיווקית</div>
+    <h1>אסטרטגיית פרסום ממומן<br><em>ערן שומרון יועצים</em></h1>
+    <p class="cover-sub">Facebook & Instagram — תוכנית עבודה מקיפה לייצור לידים איכותיים מבעלי מפעלים ותעשיות</p>
+    <p class="cover-meta">מאי 2026 · גרסה 1.0</p>
+  </div>
+</header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="container hero-content">
-    <div class="hero-badge">🏭 ייעוץ עסקי לתעשייה ומפעלים</div>
-    <h1>
-      המפעל שלך יכול להרוויח יותר.
-      <span>הרבה יותר.</span>
-    </h1>
-    <p class="hero-sub">
-      ערן שומרון יועצים מתמחה בייעוץ עסקי מעשי לבעלי מפעלים, תעשיות וקבלנים — מזהים היכן הכסף נתקע, ומשחררים את הצמיחה. בלי תאוריות, בלי סיסמאות — תוצאות בשטח.
-    </p>
-    <a href="#form" class="cta-btn">רוצה לשמוע איך? דברו איתנו →</a>
-    
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-num">+20</span>
-        <span class="stat-label">שנות ניסיון בשטח</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">+1,000</span>
-        <span class="stat-label">עסקים שיפרו תוצאות</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">87%</span>
-        <span class="stat-label">לקוחות חוזרים</span>
-      </div>
+<!-- TOC -->
+<section>
+  <div class="container">
+    <div class="toc">
+      <h3>📑 תוכן עניינים</h3>
+      <ol class="toc-list">
+        <li><a href="#overview">סקירה עסקית ומצב נוכחי</a></li>
+        <li><a href="#audience">הגדרת קהלי יעד</a></li>
+        <li><a href="#geo">מיקוד גיאוגרפי — אזורי תעשייה</a></li>
+        <li><a href="#funnel">משפך שיווקי + מסע לקוח</a></li>
+        <li><a href="#creatives">אסטרטגיית קריאייטיב ומודעות</a></li>
+        <li><a href="#campaigns">מבנה קמפיינים</a></li>
+        <li><a href="#budget">תקציב ו-KPIs</a></li>
+        <li><a href="#landing">דף נחיתה — המלצות</a></li>
+        <li><a href="#timeline">לו״ז הקמה ושלבים</a></li>
+        <li><a href="#next">צעדים הבאים</a></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- PAIN POINTS -->
-<section class="pain">
+<!-- 1. OVERVIEW -->
+<section id="overview">
   <div class="container">
-    <div class="section-tag">מכירים את זה?</div>
-    <h2 class="section-title">האתגרים שבעלי מפעלים מתמודדים איתם כל יום</h2>
-    <p class="section-sub">אם אחד מהם נשמע מוכר — אתם לא לבד. ויש פתרון.</p>
-    
-    <div class="pain-grid">
-      <div class="pain-card">
-        <div class="pain-icon">📉</div>
-        <h3>המרווחים הולכים ונשחקים</h3>
-        <p>עלויות חומרי גלם עולות, עובדים יקרים, ובסוף החודש לא נשאר מספיק. מרגישים שעובדים בשביל לשלם חשבונות.</p>
+    <div class="section-num">1</div>
+    <h2 class="section-title">סקירה עסקית ומצב נוכחי</h2>
+    <p class="section-sub">ניתוח המצב הקיים לפני כניסה לפרסום</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="card-icon">🏢</span>
+        <h3>על העסק</h3>
+        <p>ערן שומרון יועצים — ייעוץ עסקי מעשי לבעלי מפעלים, תעשיות, קבלנים ועסקי לואו-טק. 20+ שנות ניסיון, 1,000+ עסקים. מתמחים בשיפור רווחיות, ייעול תהליכים, ובהירות ניהולית.</p>
       </div>
-      <div class="pain-card">
-        <div class="pain-icon">🔄</div>
-        <h3>תהליכים שבורים שאוכלים זמן</h3>
-        <p>כל יום אותם כיבויי שריפות. תהליכים שלא עובדים, עובדים שלא יודעים מה באחריותם, ותחושה שהגלגל מסתובב ריק.</p>
+      <div class="card">
+        <span class="card-icon">🎯</span>
+        <h3>יעדים</h3>
+        <p>עד 50 לידים בחודש מבעלי מפעלים ותעשיינים. כיום — 1-2 לידים ביום. דף נחיתה (Zapier) עלה לאוויר לאחרונה. טרם נוסה פרסום ממומן.</p>
       </div>
-      <div class="pain-card">
-        <div class="pain-icon">🎯</div>
-        <h3>רוצים לצמוח אבל לא יודעים איך</h3>
-        <p>יש ביקוש, יש פוטנציאל — אבל אין תוכנית מסודרת. כל החלטה מרגישה כמו הימור, ואין מי שייתן מבט חיצוני מנוסה.</p>
+      <div class="card">
+        <span class="card-icon">💰</span>
+        <h3>תקציב</h3>
+        <p>400₪ יומי = ~12,000₪ חודשי. תקציב טוב לקמפיין B2B ממוקד. מאפשר בדיקת 3-4 קהלים במקביל + קריאייטיב מגוון.</p>
       </div>
+    </div>
+
+    <div class="highlight-box">
+      <strong>💡 ההזדמנות:</strong> הנישה של ייעוץ עסקי למפעלים ותעשיות היא שוק עם מעט מתחרים בפרסום ממומן. רוב היועצים בתחום עדיין עובדים על המלצות ושיווק פה לפה. כניסה אגרסיבית ומדויקת עכשיו יכולה לתפוס נתח שוק משמעותי.
     </div>
   </div>
 </section>
 
-<!-- WHO IS IT FOR -->
-<section class="audience">
+<!-- 2. AUDIENCE -->
+<section id="audience">
   <div class="container">
-    <div class="section-tag">למי זה מתאים?</div>
-    <h2 class="section-title">ייעוץ שמותאם לתעשייה שלכם</h2>
-    <p class="section-sub">אנחנו עובדים עם בעלי עסקים שמבינים שצריך שינוי — ומחפשים מישהו שמכיר את השטח</p>
-    
-    <div class="audience-grid">
-      <div class="audience-item">
-        <span class="emoji">🏭</span>
-        <h3>בעלי מפעלים</h3>
-        <p>ייצור, אריזה, מתכת, פלסטיק, עץ, מזון</p>
+    <div class="section-num">2</div>
+    <h2 class="section-title">הגדרת קהלי יעד</h2>
+    <p class="section-sub">שלושה קהלים מרכזיים שנפעיל במקביל ונבדוק ביצועים</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-tag">קהל A — ראשי</div>
+        <span class="card-icon">🏭</span>
+        <h3>בעלי מפעלים ותעשיינים</h3>
+        <p><strong>תפקידים:</strong> בעלים, מנכ"ל, סמנכ"ל תפעול<br>
+        <strong>תעשיות:</strong> מזון, מתכת, פלסטיק, עץ, אריזה, טקסטיל, כימיה<br>
+        <strong>גודל:</strong> 10-200 עובדים<br>
+        <strong>אינטרסים:</strong> ניהול עסק, תעשייה, ייצור, ייבוא/ייצוא, שרשרת אספקה<br>
+        <strong>התנהגות:</strong> בעלי עסקים, מקבלי החלטות</p>
       </div>
-      <div class="audience-item">
-        <span class="emoji">🔧</span>
-        <h3>קבלנים ותעשיינים</h3>
-        <p>בנייה, תשתיות, תחזוקה, קבלני משנה</p>
+      <div class="card">
+        <div class="card-tag">קהל B — משלים</div>
+        <span class="card-icon">🔧</span>
+        <h3>קבלנים ובעלי חברות תשתית</h3>
+        <p><strong>תפקידים:</strong> בעלים, מנהל פרויקטים<br>
+        <strong>תחומים:</strong> בנייה, תשתיות, חשמל, אינסטלציה, מיזוג, קבלני משנה<br>
+        <strong>גודל:</strong> 5-100 עובדים<br>
+        <strong>אינטרסים:</strong> ניהול פרויקטים, קבלנות, נדל"ן מסחרי<br>
+        <strong>כאב:</strong> מרווחים דקים, ניהול עובדים, תזרים לא יציב</p>
       </div>
-      <div class="audience-item">
-        <span class="emoji">📦</span>
+      <div class="card">
+        <div class="card-tag">קהל C — רחב</div>
+        <span class="card-icon">📦</span>
         <h3>עסקים בלואו-טק</h3>
-        <p>ייבוא, ייצוא, הפצה, לוגיסטיקה, מחסנים</p>
+        <p><strong>תפקידים:</strong> בעלי עסקים<br>
+        <strong>תחומים:</strong> לוגיסטיקה, הפצה, ייבוא, סחר סיטונאי, מחסנים<br>
+        <strong>גודל:</strong> 5-150 עובדים<br>
+        <strong>אינטרסים:</strong> ניהול עסקי, צמיחה, יעילות תפעולית<br>
+        <strong>כאב:</strong> רוצים לצמוח אבל לא יודעים מאיפה להתחיל</p>
       </div>
-      <div class="audience-item">
-        <span class="emoji">⚙️</span>
-        <h3>חברות ייצור</h3>
-        <p>קווי ייצור, OEM, חברות עם 10-200 עובדים</p>
-      </div>
+    </div>
+
+    <div class="accent-box">
+      <strong>🎯 Lookalike:</strong> ברגע שנצבור 50-100 לידים איכותיים — ניצור קהל Lookalike 1%-3% שידייק את הטרגוט עוד יותר. זה game changer ב-B2B.
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="process">
+<!-- 3. GEO -->
+<section id="geo">
   <div class="container">
-    <div class="section-tag">איך זה עובד?</div>
-    <h2 class="section-title">4 צעדים מהמפעל שלכם — לתוצאות</h2>
-    <p class="section-sub">תהליך ברור, מובנה, ומותאם אישית לעסק שלכם</p>
-    
-    <div class="steps">
-      <div class="step">
-        <h3>אבחון מעמיק</h3>
-        <p>מגיעים למפעל, מבינים את המציאות — תהליכים, אנשים, מספרים. לא מנייר, מהשטח.</p>
-      </div>
-      <div class="step">
-        <h3>מיפוי הזדמנויות</h3>
-        <p>מזהים בדיוק היכן הכסף נתקע — עלויות מיותרות, צווארי בקבוק, רווחים שמחכים על השולחן.</p>
-      </div>
-      <div class="step">
-        <h3>תוכנית פעולה</h3>
-        <p>מגבשים תוכנית ברורה עם סדרי עדיפויות — מה עושים קודם, מה מניב את התשואה הגבוהה ביותר.</p>
-      </div>
-      <div class="step">
-        <h3>ליווי ותוצאות</h3>
-        <p>נמצאים לצדכם בהטמעה, מוודאים שהשינויים עובדים — ומודדים את ההשפעה על השורה התחתונה.</p>
-      </div>
+    <div class="section-num">3</div>
+    <h2 class="section-title">מיקוד גיאוגרפי — אזורי תעשייה</h2>
+    <p class="section-sub">טרגוט לפי אזורי תעשייה ספציפיים + רדיוסים מדויקים</p>
+
+    <h3 style="font-size:17px;margin-bottom:12px">🗺️ אזורי מיקוד ראשיים</h3>
+    <div class="geo-tags">
+      <span class="geo-tag">📍 א.ת. מרגלות הגלבוע</span>
+      <span class="geo-tag">📍 א.ת. אלון תבור</span>
+      <span class="geo-tag">📍 א.ת. ציפורית / סגולה</span>
+      <span class="geo-tag">📍 א.ת. עפולה</span>
+      <span class="geo-tag">📍 א.ת. יקנעם</span>
+      <span class="geo-tag">📍 א.ת. קיסריה</span>
+      <span class="geo-tag">📍 א.ת. בר-לב (מגדל העמק)</span>
+      <span class="geo-tag">📍 א.ת. חיפה (מפרץ)</span>
+      <span class="geo-tag">📍 א.ת. חריש / וואדי ערה</span>
+    </div>
+
+    <div class="highlight-box">
+      <strong>📌 שיטת טרגוט מומלצת:</strong><br>
+      <strong>קמפיין 1 — Pin Drop:</strong> הנחת נעצים (pins) ישירות על אזורי תעשייה ספציפיים עם רדיוס 5-10 ק"מ. מדויק מאוד, מגיע לאנשים שפיזית נמצאים שם.<br><br>
+      <strong>קמפיין 2 — רחב צפון:</strong> כל אזור הצפון (חיפה, עמקים, גליל) + אינטרסים של בעלי עסקים/תעשייה. רשת רחבה יותר שתופסת תעשיינים שלא נמצאים באזור ספציפי.<br><br>
+      <strong>קמפיין 3 — ארצי:</strong> ללא הגבלה גיאוגרפית, רק לפי תפקידים ואינטרסים. ייתפוס את מי שלא נופל בגיאוגרפיה הספציפית.
+    </div>
+
+    <div class="accent-box">
+      <strong>⚡ טיפ:</strong> ב-Meta אפשר לטרגט לפי "אנשים שגרים או היו לאחרונה באזור הזה" — מה שמושלם לבעלי מפעלים שנמצאים באזורי תעשייה בשעות העבודה. נשתמש באפשרות "People recently in this location".
     </div>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="proof">
+<!-- 4. FUNNEL -->
+<section id="funnel">
   <div class="container">
-    <div class="section-tag">מה אומרים עלינו</div>
-    <h2 class="section-title">בעלי עסקים שכבר עברו את התהליך</h2>
-    <p class="section-sub">+1,000 עסקים שיפרו את הרווחיות שלהם</p>
-    
-    <div class="testimonials">
-      <div class="testimonial">
-        <div class="stars">★★★★★</div>
-        <p>ערן שומרון ויועציו הם מסוג האנשים שאתה פוגש פעם בחיים ואז שואל את עצמך איך הסתדרת בלעדיהם. יש בו שילוב נדיר של עומק מקצועי, אינטואיציה חדה ויכולת לראות את העסק שלך מבפנים כאילו הוא שלו. בתהליך איתו אתה מרגיש שותפות אמיתית.</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">מ</div>
-          <div>
-            <div class="testimonial-name">מנכ״ל חברת ייצור</div>
-            <div class="testimonial-role">אזור תעשייה מרכז</div>
-          </div>
+    <div class="section-num">4</div>
+    <h2 class="section-title">משפך שיווקי + מסע לקוח</h2>
+    <p class="section-sub">מהמודעה ועד הסגירה — כל שלב מתוכנן</p>
+
+    <div class="funnel">
+      <div class="funnel-step">
+        <span class="funnel-icon">👁️</span>
+        <div class="funnel-text">חשיפה — מודעה בפיד<span>בעל מפעל רואה מודעה שמדברת על הכאב שלו</span></div>
+      </div>
+      <div class="funnel-step">
+        <span class="funnel-icon">👆</span>
+        <div class="funnel-text">קליק — כניסה לדף נחיתה<span>עוברים לדף עם עדויות, תהליך עבודה, ו-CTA ברור</span></div>
+      </div>
+      <div class="funnel-step">
+        <span class="funnel-icon">📝</span>
+        <div class="funnel-text">ליד — השארת פרטים<span>שם, טלפון, סוג עסק, אתגר מרכזי</span></div>
+      </div>
+      <div class="funnel-step">
+        <span class="funnel-icon">📞</span>
+        <div class="funnel-text">שיחה — יצירת קשר תוך 2 שעות<span>מירי/ערן חוזרים ללקוח, שיחת אבחון ראשונית</span></div>
+      </div>
+      <div class="funnel-step">
+        <span class="funnel-icon">🤝</span>
+        <div class="funnel-text">סגירה — התחלת תהליך ייעוץ<span>פגישה פרונטלית/זום → חתימה</span></div>
+      </div>
+    </div>
+
+    <div class="coral-box">
+      <strong>⚠️ קריטי — מהירות תגובה:</strong> ב-B2B, ליד שלא חוזרים אליו תוך 2 שעות — מת. ממליץ בחום: שיחה חוזרת תוך 30 דקות. זה ההבדל בין ליד לעסקה.
+    </div>
+
+    <h3 style="font-size:17px;margin:28px 0 12px">🔄 ריטרגטינג (רימרקטינג)</h3>
+    <ul class="check-list">
+      <li><strong>שלב 1:</strong> כל מי שנכנס לדף נחיתה ולא השאיר פרטים — מקבל מודעת עדות + CTA חוזר (3-7 ימים)</li>
+      <li><strong>שלב 2:</strong> כל מי שהתחיל למלא טופס ולא סיים — מודעת "שכחת משהו?" (1-3 ימים)</li>
+      <li><strong>שלב 3:</strong> כל מי שצפה בסרטון 50%+ — מודעה ישירה עם CTA "דברו עם ערן"</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. CREATIVES -->
+<section id="creatives">
+  <div class="container">
+    <div class="section-num">5</div>
+    <h2 class="section-title">אסטרטגיית קריאייטיב ומודעות</h2>
+    <p class="section-sub">סוגי מודעות, זוויות מסר, ודוגמאות טקסט</p>
+
+    <h3 style="font-size:17px;margin-bottom:16px">📐 סוגי קריאייטיב</h3>
+    <div class="cards">
+      <div class="card">
+        <span class="card-icon">🎬</span>
+        <h3>סרטון עדות (45-90 שנ׳)</h3>
+        <p>לקוח מספר איך ערן שינה את העסק שלו. הפורמט הכי חזק ב-B2B. אותנטי, בלי הפקה יתרה. בעל מפעל אמיתי ברצפת הייצור.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📸</span>
+        <h3>תמונה + טקסט ישיר</h3>
+        <p>תמונה של ערן במפעל / באזור תעשייה + headline חד. פורמט קלאסי שעובד. נבדוק 3-4 גרסאות headline.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🎠</span>
+        <h3>קרוסלה — 4 שלבי התהליך</h3>
+        <p>כל שקופית = שלב בתהליך: אבחון → מיפוי → תוכנית → תוצאות. מושך עין, מסביר, ובונה אמון.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📊</span>
+        <h3>מודעת מספרים / סטטיסטיקות</h3>
+        <p>"87% מהלקוחות חוזרים" / "1,000+ עסקים שיפרו תוצאות" / "20+ שנות ניסיון" — סושיאל פרוף חזק.</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:17px;margin:32px 0 16px">✍️ דוגמאות לזוויות מסר</h3>
+    <div class="ad-examples">
+      <div class="ad-example">
+        <div class="ad-header">📌 זווית: כאב (Pain)</div>
+        <div class="ad-body">
+          <h4>"המפעל עובד. אתה עובד. אבל הרווח לא גדל."</h4>
+          <p>אם אתה בעל מפעל שמרגיש שהוא עובד קשה בלי לראות את זה בשורה התחתונה — אתה לא לבד.<br><br>ב-87% מהמקרים, הבעיה היא לא המוצר. היא בתהליכים.<br><br>ערן שומרון יועצים עובדים עם בעלי מפעלים כבר 20+ שנה. מגיעים לשטח, מבינים את המציאות, ונותנים פתרונות שעובדים מחר בבוקר.<br><br>👇 השאירו פרטים לשיחת אבחון ראשונית — ללא עלות</p>
+          <span class="ad-cta-tag">לשיחת ייעוץ חינם ←</span>
         </div>
+        <div class="ad-meta"><span>Facebook/Instagram Feed</span><span>קהל: בעלי מפעלים</span></div>
       </div>
-      <div class="testimonial">
-        <div class="stars">★★★★★</div>
-        <p>כאחד שנמצא בתהליך עם ערן שומרון והצוות — חייב להגיד שאין צוות כזה. ערך והתפתחות. השינוי שעברנו מתחילת התהליך ועד עכשיו זה פשוט מטורף ושווה כל שקל. התוצאות שוות מיליונים!</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">ד</div>
-          <div>
-            <div class="testimonial-name">בעל מפעל</div>
-            <div class="testimonial-role">אזור תעשייה צפון</div>
-          </div>
+      <div class="ad-example">
+        <div class="ad-header">📌 זווית: סמכות (Authority)</div>
+        <div class="ad-body">
+          <h4>"ייעצתי ל-1,000+ בעלי מפעלים. הטעות הכי נפוצה? אותה טעות."</h4>
+          <p>רוב בעלי התעשיות שפגשתי חושבים שהבעיה היא מכירות. אבל כשנכנסים לשטח, מגלים שהכסף נתקע במקומות אחרים לגמרי.<br><br>תהליכים שבורים. תפקידים לא מוגדרים. החלטות מתוך לחץ.<br><br>20 שנה בשטח לימדו אותי דבר אחד: הפתרון תמיד פשוט יותר ממה שחושבים.<br><br>רוצים לגלות איפה הכסף נתקע אצלכם?</p>
+          <span class="ad-cta-tag">לאבחון חינם ←</span>
         </div>
+        <div class="ad-meta"><span>Facebook/Instagram Feed</span><span>קהל: תעשיינים + קבלנים</span></div>
+      </div>
+    </div>
+
+    <h3 style="font-size:17px;margin:32px 0 12px">🔑 כללי קופי למודעות</h3>
+    <ul class="check-list">
+      <li><strong>שפה פשוטה.</strong> קהל היעד הוא תעשיינים ולואו-טק — לא סטארטאפיסטים. בלי באזוורדס, בלי אנגלית מיותרת.</li>
+      <li><strong>פתיחה חזקה.</strong> 3 השורות הראשונות חייבות לעצור את הסקרול. כאב / שאלה / משפט מפתיע.</li>
+      <li><strong>הוכחה חברתית.</strong> כל מודעה צריכה לכלול לפחות אלמנט אחד של סמכות: מספרים, עדויות, שנות ניסיון.</li>
+      <li><strong>CTA ברור.</strong> תמיד לסיים עם הנעה לפעולה — "השאירו פרטים", "לשיחת ייעוץ", "לאבחון חינם".</li>
+      <li><strong>בדיקת 3+ גרסאות.</strong> לכל קמפיין מינימום 3 קריאייטיבים שונים. נותנים לאלגוריתם לבחור את המנצח.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. CAMPAIGNS -->
+<section id="campaigns">
+  <div class="container">
+    <div class="section-num">6</div>
+    <h2 class="section-title">מבנה קמפיינים</h2>
+    <p class="section-sub">מבנה מומלץ ל-Meta Ads — ברור, ניתן למדידה, ניתן לאופטימיזציה</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>קמפיין</th>
+          <th>מטרה</th>
+          <th>קהל</th>
+          <th>גיאו</th>
+          <th>תקציב יומי</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>🎯 C1 — Pin Drop</strong></td>
+          <td>Leads</td>
+          <td>בעלי מפעלים + אינטרסים</td>
+          <td>אזורי תעשייה (pins)</td>
+          <td>150₪</td>
+        </tr>
+        <tr>
+          <td><strong>🌐 C2 — צפון רחב</strong></td>
+          <td>Leads</td>
+          <td>תעשיינים + קבלנים + לואו-טק</td>
+          <td>חיפה, עמקים, גליל</td>
+          <td>150₪</td>
+        </tr>
+        <tr>
+          <td><strong>🔁 C3 — ריטרגטינג</strong></td>
+          <td>Leads</td>
+          <td>מבקרי דף נחיתה + וידאו</td>
+          <td>ארצי</td>
+          <td>50₪</td>
+        </tr>
+        <tr>
+          <td><strong>📹 C4 — וידאו (מודעות)</strong></td>
+          <td>Video Views</td>
+          <td>Broad — בעלי עסקים</td>
+          <td>ארצי</td>
+          <td>50₪</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight-box">
+      <strong>🧠 לוגיקה:</strong> C1 ו-C2 הם מנועי הלידים. C3 תופס את מי שהתעניין ולא השאיר פרטים. C4 בונה קהל חם לעתיד + מספק חומר לריטרגטינג. סך הכל = 400₪ יומי.
+    </div>
+
+    <h3 style="font-size:17px;margin:28px 0 12px">⚙️ הגדרות טכניות</h3>
+    <ul class="check-list">
+      <li><strong>Objective:</strong> Leads (Conversion) — אופטימיזציה להשארת פרטים בדף נחיתה</li>
+      <li><strong>Attribution:</strong> 7-day click, 1-day view</li>
+      <li><strong>Placements:</strong> Facebook Feed, Instagram Feed, Facebook Reels, Instagram Reels (שאר — כיבוי)</li>
+      <li><strong>גיל:</strong> 30-65</li>
+      <li><strong>Advantage+ Creative:</strong> מופעל — לתת ל-Meta לעשות אופטימיזציה</li>
+      <li><strong>פיקסל:</strong> חובה להתקין Meta Pixel + Conversion API על דף הנחיתה</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. BUDGET -->
+<section id="budget">
+  <div class="container">
+    <div class="section-num">7</div>
+    <h2 class="section-title">תקציב ו-KPIs</h2>
+    <p class="section-sub">יעדים מספריים + חלוקת תקציב</p>
+
+    <div class="budget-grid">
+      <div class="budget-card">
+        <span class="num">400₪</span>
+        <span class="label">תקציב יומי</span>
+      </div>
+      <div class="budget-card">
+        <span class="num">~12K₪</span>
+        <span class="label">תקציב חודשי</span>
+      </div>
+      <div class="budget-card">
+        <span class="num">240-500₪</span>
+        <span class="label">עלות ליד צפויה</span>
+      </div>
+      <div class="budget-card">
+        <span class="num">25-50</span>
+        <span class="label">לידים בחודש (יעד)</span>
+      </div>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>מדד</th>
+          <th>יעד חודש ראשון</th>
+          <th>יעד חודש 3</th>
+          <th>הערות</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>CPL (עלות ליד)</strong></td>
+          <td>350-500₪</td>
+          <td>200-350₪</td>
+          <td>B2B ייעוץ — CPL גבוה אבל ערך עסקה גבוה</td>
+        </tr>
+        <tr>
+          <td><strong>לידים</strong></td>
+          <td>25-35</td>
+          <td>35-50</td>
+          <td>אחרי אופטימיזציה + Lookalike</td>
+        </tr>
+        <tr>
+          <td><strong>CTR</strong></td>
+          <td>1.0-1.5%</td>
+          <td>1.5-2.5%</td>
+          <td>ממוצע B2B בישראל</td>
+        </tr>
+        <tr>
+          <td><strong>CR דף נחיתה</strong></td>
+          <td>8-12%</td>
+          <td>12-18%</td>
+          <td>אחרי שיפורי דף</td>
+        </tr>
+        <tr>
+          <td><strong>שיעור סגירה</strong></td>
+          <td>10-15%</td>
+          <td>15-20%</td>
+          <td>מתוך הלידים שנכנסים</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="accent-box">
+      <strong>💰 חישוב ROI:</strong> אם CPL ממוצע = 350₪, 35 לידים בחודש = 12,250₪. אם 15% סוגרים = ~5 לקוחות חדשים. אם ערך לקוח ממוצע = 10K-30K₪+ → ROI של x4-x12 על ההשקעה. ייעוץ עסקי הוא שירות בערך גבוה — מספיקות 2-3 עסקאות בחודש כדי שהקמפיין יהיה מאוד רווחי.
+    </div>
+  </div>
+</section>
+
+<!-- 8. LANDING -->
+<section id="landing">
+  <div class="container">
+    <div class="section-num">8</div>
+    <h2 class="section-title">דף נחיתה — המלצות</h2>
+    <p class="section-sub">מה הדף חייב לכלול כדי להמיר בצורה אופטימלית</p>
+
+    <ol class="num-list">
+      <li><strong>Headline חד שמדבר על הכאב:</strong> "המפעל שלך יכול להרוויח יותר. בלי לעבוד קשה יותר." — לא על ערן, על הלקוח.</li>
+      <li><strong>תת-כותרת עם הבטחה:</strong> "ייעוץ מעשי שמביא תוצאות מדידות תוך 90 יום" — ספציפי, מדיד.</li>
+      <li><strong>עדויות של לקוחות (וידאו עדיף):</strong> לפחות 2-3 עדויות. אם יש וידאו — זה שווה זהב. בעל מפעל אמיתי > טקסט.</li>
+      <li><strong>תהליך העבודה ב-4 שלבים:</strong> ויזואלי, ברור, מסיר חוסר ודאות. "זה מה שקורה אחרי שתשאירו פרטים".</li>
+      <li><strong>מספרים וסטטיסטיקות:</strong> 20+ שנים, 1,000+ עסקים, 87% חוזרים — הוכחה חברתית חזקה.</li>
+      <li><strong>טופס קצר:</strong> שם + טלפון + סוג עסק. לא יותר. כל שדה נוסף הורג המרות.</li>
+      <li><strong>CTA בולט ובכמה מקומות:</strong> לא רק בסוף. גם בראש הדף, גם אחרי העדויות, גם באמצע.</li>
+      <li><strong>מותאם מובייל לחלוטין:</strong> 80%+ התנועה מפייסבוק היא ממובייל. מהירות טעינה < 3 שניות.</li>
+      <li><strong>Meta Pixel + Conversion API:</strong> חובה. בלי זה — Meta עיוור ולא ילמד למי להראות.</li>
+    </ol>
+
+    <div class="coral-box">
+      <strong>🔥 ממליץ בחום:</strong> לשקול לבנות דף נחיתה ייעודי ברמה גבוהה (לא רק Zapier) — עם עיצוב מקצועי, מהירות טעינה גבוהה, ו-Pixel מלא. ההשקעה בדף תחזיר את עצמה ב-CR גבוה יותר.
+    </div>
+  </div>
+</section>
+
+<!-- 9. TIMELINE -->
+<section id="timeline">
+  <div class="container">
+    <div class="section-num">9</div>
+    <h2 class="section-title">לו״ז הקמה ושלבים</h2>
+    <p class="section-sub">תוכנית עבודה ל-4 שבועות ראשונים</p>
+
+    <div class="timeline">
+      <div class="timeline-item active">
+        <div class="timeline-week">שבוע 1 — הקמה</div>
+        <h4>תשתית + הקמת קמפיינים</h4>
+        <p>התקנת Pixel, הגדרת Events, בניית קהלים, יצירת 3-4 קריאייטיבים, בדיקת דף נחיתה, הקמת 4 קמפיינים, בדיקות QA.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-week">שבוע 2 — למידה</div>
+        <h4>בדיקה ולמידה</h4>
+        <p>הפעלה עם 70% תקציב. מעקב יומי אחרי CTR, CPL, CR. זיהוי קריאייטיב מנצח. כיבוי מודעות חלשות.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-week">שבוע 3 — אופטימיזציה</div>
+        <h4>שיפור ביצועים</h4>
+        <p>העלאת תקציב למודעות מנצחות. הוספת גרסאות חדשות. שיפורי דף נחיתה לפי נתונים. הפעלת ריטרגטינג מלא.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-week">שבוע 4 — סקייל</div>
+        <h4>דוח + הרחבה</h4>
+        <p>דוח ביצועים מלא. שיחת סטטוס. החלטה על הרחבה/שינוי כיוון. בניית Lookalike אם יש מספיק לידים.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FORM -->
-<section class="form-section" id="form">
-  <div class="container">
-    <div class="form-wrapper">
-      <div id="form-content">
-        <h2>מוכנים לשפר את התוצאות?</h2>
-        <p class="form-sub">השאירו פרטים ונחזור אליכם תוך 24 שעות עם המלצה ראשונית — בלי עלות, בלי התחייבות.</p>
-        
-        <form id="lead-form" onsubmit="return handleSubmit(event)">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">שם מלא *</label>
-              <input type="text" id="name" name="name" required placeholder="השם שלכם">
-            </div>
-            <div class="form-group">
-              <label for="phone">טלפון *</label>
-              <input type="tel" id="phone" name="phone" required placeholder="050-000-0000">
-            </div>
-          </div>
-          
-          <div class="form-group">
-            <label for="business">סוג העסק *</label>
-            <select id="business" name="business" required>
-              <option value="" disabled selected>בחרו תחום</option>
-              <option value="מפעל ייצור">מפעל ייצור</option>
-              <option value="קבלן / תשתיות">קבלן / תשתיות</option>
-              <option value="ייבוא / ייצוא">ייבוא / ייצוא</option>
-              <option value="לוגיסטיקה / הפצה">לוגיסטיקה / הפצה</option>
-              <option value="עסק תעשייתי אחר">עסק תעשייתי אחר</option>
-            </select>
-          </div>
-          
-          <div class="form-row">
-            <div class="form-group">
-              <label for="employees">מספר עובדים</label>
-              <select id="employees" name="employees">
-                <option value="" disabled selected>בחרו</option>
-                <option value="1-10">1-10</option>
-                <option value="10-30">10-30</option>
-                <option value="30-100">30-100</option>
-                <option value="100+">100+</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="location">אזור</label>
-              <select id="location" name="location">
-                <option value="" disabled selected>בחרו אזור</option>
-                <option value="צפון">צפון</option>
-                <option value="חיפה והקריות">חיפה והקריות</option>
-                <option value="עמק יזרעאל / הגלבוע">עמק יזרעאל / הגלבוע</option>
-                <option value="שרון">שרון</option>
-                <option value="מרכז">מרכז</option>
-                <option value="דרום">דרום</option>
-              </select>
-            </div>
-          </div>
-          
-          <div class="form-group">
-            <label for="challenge">מה האתגר המרכזי?</label>
-            <textarea id="challenge" name="challenge" placeholder="ספרו לנו בקצרה מה מטריד אתכם..."></textarea>
-          </div>
-          
-          <button type="submit" class="submit-btn">שלחו — ונחזור אליכם בהקדם →</button>
-          
-          <div class="form-trust">
-            <span>🔒 פרטיות מלאה</span>
-            <span>⚡ תגובה תוך 24 שעות</span>
-            <span>💬 ללא התחייבות</span>
-          </div>
-        </form>
-      </div>
-      
-      <div class="form-success" id="form-success">
-        <div style="font-size:48px;margin-bottom:16px">✅</div>
-        <h3>הפרטים התקבלו!</h3>
-        <p>ניצור איתכם קשר תוך 24 שעות.<br>מחכים לדבר איתכם!</p>
-      </div>
+<!-- 10. NEXT STEPS -->
+<section id="next" style="background:linear-gradient(135deg,var(--dark),var(--primary));color:var(--white)">
+  <div class="container" style="text-align:center">
+    <div class="section-num" style="background:var(--accent);color:var(--dark)">10</div>
+    <h2 style="font-size:clamp(22px,3.5vw,30px);font-weight:800;margin-bottom:12px;color:var(--white)">צעדים הבאים</h2>
+    <p style="color:rgba(255,255,255,0.7);font-size:16px;max-width:500px;margin:0 auto 32px">מה צריך כדי להתחיל</p>
+
+    <div style="text-align:right;max-width:600px;margin:0 auto;background:rgba(255,255,255,0.08);border-radius:12px;padding:32px">
+      <ol class="num-list" style="border-color:rgba(255,255,255,0.1)">
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>גישה לחשבון Meta Business</strong> — או פתיחת חשבון פרסום חדש</li>
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>התקנת Pixel על דף הנחיתה</strong> — נדאג לזה אנחנו</li>
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>חומרי גלם:</strong> תמונות של ערן במפעלים, לוגו, עדויות וידאו (אם קיימות)</li>
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>אישור על קופי + קריאייטיב</strong> — נשלח לאישור לפני עלייה</li>
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>הגדרת תהליך טיפול בלידים:</strong> מי חוזר? תוך כמה זמן? CRM?</li>
+        <li style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.1)"><strong>אישור סופי</strong> — וממריאים 🚀</li>
+      </ol>
     </div>
   </div>
 </section>
@@ -385,77 +617,11 @@ body{font-family:'Heebo',sans-serif;color:var(--text);background:var(--bg);line-
 <!-- FOOTER -->
 <footer class="footer">
   <div class="container">
-    <p>© 2026 ערן שומרון יועצים — ייעוץ עסקי למפעלים ותעשיות | <a href="https://eranshomron.co.il" target="_blank">eranshomron.co.il</a></p>
+    <span class="footer-brand">Renumber Agency</span>
+    <p>מסמך סודי — הוכן עבור ערן שומרון יועצים · מאי 2026</p>
+    <p style="margin-top:8px"><a href="https://renumber-agency.co.il" style="color:rgba(255,255,255,0.5);text-decoration:none">renumber-agency.co.il</a></p>
   </div>
 </footer>
-
-<!-- FLOAT CTA (MOBILE) -->
-<div class="float-cta" id="float-cta">
-  <a href="#form" class="cta-btn">השאירו פרטים — שיחת ייעוץ ראשונית חינם →</a>
-</div>
-
-<script>
-// Show float CTA after scroll
-let floatShown = false;
-window.addEventListener('scroll', () => {
-  const fc = document.getElementById('float-cta');
-  const formSection = document.getElementById('form');
-  const formRect = formSection.getBoundingClientRect();
-  
-  if (window.scrollY > 400 && formRect.top > window.innerHeight) {
-    fc.style.display = 'block';
-    floatShown = true;
-  } else {
-    fc.style.display = 'none';
-  }
-});
-
-// Form submission
-function handleSubmit(e) {
-  e.preventDefault();
-  
-  const formData = {
-    name: document.getElementById('name').value,
-    phone: document.getElementById('phone').value,
-    business: document.getElementById('business').value,
-    employees: document.getElementById('employees').value,
-    location: document.getElementById('location').value,
-    challenge: document.getElementById('challenge').value,
-    timestamp: new Date().toISOString(),
-    source: 'landing_page_facebook'
-  };
-  
-  // Send to webhook (configure your endpoint)
-  // TODO: Replace with actual webhook URL
-  const WEBHOOK_URL = '';
-  if (WEBHOOK_URL) {
-    fetch(WEBHOOK_URL, {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify(formData)
-    }).catch(() => {});
-  }
-  
-  // Track conversion
-  // fbq('track', 'Lead', { content_name: 'eran_shomron_consulting' });
-  
-  // Show success
-  document.getElementById('form-content').style.display = 'none';
-  document.getElementById('form-success').style.display = 'block';
-  document.getElementById('float-cta').style.display = 'none';
-  
-  return false;
-}
-
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    e.preventDefault();
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-});
-</script>
 
 </body>
 </html>
